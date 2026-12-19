@@ -1,0 +1,28 @@
+THE COZY CRAFT HOME — 10 NEW ARTICLES
+
+This folder contains 10 standalone English-language HTML articles.
+
+UPLOAD:
+1. Open your GitHub repository: https://github.com/paygoworld/symbat2026.github.io
+2. Choose Add file → Upload files.
+3. Upload all 10 .html files from this folder and commit the changes.
+4. After uploading, add links to these pages from the relevant category or home page so visitors can find them.
+5. Add the URLs below to sitemap.xml, keeping the existing XML structure. Do not replace the existing sitemap entries.
+
+IMPORTANT:
+- These files are prepared for the domain https://thecozycrafthome.com.
+- Uploading the files alone does not automatically add navigation links to index.html.
+- Confirm that the custom domain and HTTPS work before submitting the site for AdSense review.
+- Review all content and links on the live site after publishing.
+
+SITEMAP URL ENTRIES:
+https://thecozycrafthome.com/quick-kitchen-cleaning-checklist.html
+https://thecozycrafthome.com/how-to-organize-a-small-pantry.html
+https://thecozycrafthome.com/easy-homemade-all-purpose-cleaner.html
+https://thecozycrafthome.com/one-pot-creamy-tomato-pasta.html
+https://thecozycrafthome.com/simple-overnight-oats-three-ways.html
+https://thecozycrafthome.com/easy-roasted-vegetable-wraps.html
+https://thecozycrafthome.com/diy-no-sew-felt-coasters.html
+https://thecozycrafthome.com/easy-paper-gift-bags.html
+https://thecozycrafthome.com/beginner-desk-organization-diy.html
+https://thecozycrafthome.com/simple-weekly-family-meal-planning.html
