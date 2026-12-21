@@ -1,0 +1,20 @@
+<section class="hero-image">
+  <img
+    src="images/cozy-craft-home-collage.png"
+    alt="Crafts, recipes, cleaning and cozy home ideas"
+    loading="lazy"
+  >
+</section>
+
+<style>
+.hero-image {
+  width: 100%;
+  margin: 20px auto;
+}
+.hero-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+</style>
